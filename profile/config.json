@@ -94,6 +94,22 @@
     {
       "name": "Raspberry Pi",
       "icon": "raspberrypi"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Gemini",
+      "icon": "googlegemini"
+    },
+    {
+      "name": "Claude",
+      "icon": "claude"
+    },
+    {
+      "name": "ChatGPT",
+      "icon": "chatgpt"
     }
   ],
   "projectsUrl": "https://longnhat0402.github.io",
