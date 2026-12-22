@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" role="img" aria-label="nguoi-gieo-nang — Interactive web gift released for teachers to celebrate gratitude and memories.">
+  <title>nguoi-gieo-nang — Interactive web gift released for teachers to celebrate gratitude and memories.</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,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) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url(data:font/woff2;base64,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) format('woff2'); }
+    .msq { transform-box: fill-box; transform-origin: center; animation: mPop 12s ease-out infinite; }
+    .p-in { animation: pIn 12s ease-out infinite; }
+    @keyframes mPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      8%, 87% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes pIn {
+      0%, 3% { opacity: 0; transform: translateY(6px); }
+      10%, 87% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="208.5" rx="14" ry="14" fill="#0A0F14" stroke="#1A242E" stroke-width="1.5"/>
+  
+    <rect x="34" y="34" width="16" height="16" rx="4" fill="#1463E1"/>
+    <text class="p-in" x="60" y="48" font-size="17" font-weight="700" fill="#F0F5FC" style="animation-delay:0.1s">nguoi-gieo-nang</text>
+    <rect class="msq" x="532" y="28" width="11" height="11" rx="2.5" fill="#5A9BFF" style="animation-delay:0.16s"/><rect class="msq" x="547" y="28" width="11" height="11" rx="2.5" fill="#5A9BFF" style="animation-delay:0.25s"/><rect class="msq" x="562" y="28" width="11" height="11" rx="2.5" fill="#0D2C5A" style="animation-delay:0.34s"/><rect class="msq" x="577" y="28" width="11" height="11" rx="2.5" fill="#1463E1" style="animation-delay:0.43s"/><rect class="msq" x="532" y="43" width="11" height="11" rx="2.5" fill="#1463E1" style="animation-delay:0.25s"/><rect class="msq" x="547" y="43" width="11" height="11" rx="2.5" fill="#0D2C5A" style="animation-delay:0.34s"/><rect class="msq" x="562" y="43" width="11" height="11" rx="2.5" fill="#5A9BFF" style="animation-delay:0.43s"/><rect class="msq" x="577" y="43" width="11" height="11" rx="2.5" fill="#12489A" style="animation-delay:0.52s"/>
+    <text class="p-in" x="34" y="96" font-size="14" fill="#8B9AA9" style="animation-delay:0.2s">Interactive web gift released for teachers to</text>
+<text class="p-in" x="34" y="119" font-size="14" fill="#8B9AA9" style="animation-delay:0.3s">celebrate gratitude and memories.</text>
+    <line x1="34" y1="144" x2="596" y2="144" stroke="#1A242E" stroke-width="1"/>
+    <g class="p-in" style="animation-delay:0.35s">
+      <rect x="34" y="164" width="12" height="12" rx="3" fill="#E34C26"/>
+      <text x="54" y="174" font-size="13" fill="#F0F5FC">HTML</text>
+    </g>
+    <g class="p-in" style="animation-delay:0.59s">
+        <rect x="542" y="158" width="54" height="24" rx="6" fill="#0F1824" stroke="#1A242E" stroke-width="1"/>
+        <text x="569" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8B9AA9">Gift</text>
+      </g><g class="p-in" style="animation-delay:0.47s">
+        <rect x="480" y="158" width="54" height="24" rx="6" fill="#0F1824" stroke="#1A242E" stroke-width="1"/>
+        <text x="507" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8B9AA9">CSS</text>
+      </g><g class="p-in" style="animation-delay:0.35s">
+        <rect x="418" y="158" width="54" height="24" rx="6" fill="#0F1824" stroke="#1A242E" stroke-width="1"/>
+        <text x="445" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8B9AA9">Web</text>
+      </g>
+  
+</svg>

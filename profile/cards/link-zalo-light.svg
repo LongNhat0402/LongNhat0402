@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img" aria-label="Zalo — 0376911866">
+  <title>Zalo — 0376911866</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,d09GMgABAAAAAAQ4AA8AAAAACAQAAAPeAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGx4cKAZgP1NUQVReAEQRCAqFKIRZCxIAATYCJAMSBCAFhD4HIAwHG5kGUZQwSiHZzwMbXKOME4Z85OvmdPBgSCNGqzc6Nva49VU8/HPf7/c59zYOA0ZlUZQHFHhUQIlM818eyAP5AtPP12nvF5osHVidVE6aEtjDTcDJwVInmkh29xtKwEGkSZhyqIEqN2AsyJLzgezyzv819Z+l2N2iREYzHkUVlUVRtY1GexOLwioeFibYaG9iI6pBd5MD9bWnQL1Bq6GjFZUEQUr4/x+ACWIanc+zC09OfSXMhSWjyjzLNH/yqvADJ2xxnBPHCJI6Pm/4QMcTwBcMqv7zz0XxB3GJ0O33gpz2uY9R/kKolejki0k+l7u4HgEXN6cczROmLRWgEDJaARAokFHGNcg3IJtZcQ7iFwPa4mB1ZBl+VoFaFwbWSKi+qVwtgHzo/1ve9HryIWVMueex4eGgFWhEBcQ+ACgBhRBSSNk+dzYBIy4lBK9avZSQM+rxIN8erxcbc7uhcLlSxrzIt8cTMuqCwm0fPYN6zmJjp4FTGML8k5Ad88NgjQfrdmMzIbQ1BNkJaA4koTE3wOXCGT1eSRrmWLLzWCmREOEmTxkBQuZr0+c57faTI+A2dNOsSp4tIWZ1yqjsAHdS0rGtLdOWbnOFjPY3Ch1ph4/kBFtypbJsk9Esy8odFmtOjS7LbDTJshPMUdqwKJ1RF+u0KEnzbhVavQpWmVOsRuBMuKK7vD5/U2vb8IYEIAabc6WyDINTZ7Xq9BabWorObtFHOg/tZSb0OS+cwvIbarKlBnlGnhS4wXixWlWCK9aWPD1Cz78eKeaY1rC0doWgAMdVJYVqPNYYnYTjRGv0JsNxv6HF5c4zVx1/etz4nHyZXWPCM6Ko2fxDAgtL+EYufytk8i192bxYqi3TnNpYnB+rw/UyDi90UxY/lm5LNShF8WkcgwEJUJTSYHMkMIey+7hWthw3wMnrYY0jpTDUpiouUoc+Dy+21SVk3ObOFgAEctvv2ht31jzt1yDf4jdUbm9ZACr3b346lZxy9HNUSxD8KkOeTcC/rgnEV0b3vZziOOGs4sSxQqh1I8idgMW7FRINrviKsg5vflSUMOghJTX7oRQOzVJKiwopVfpFkdXmkTmCRt2UUrMfSotG9crW4l/iVJUKOSqFq5ejXIk8dgVKFClWL0KBema1cpSoVCdalUpVeBIUKNKgXI5aKQrUqlOiSiUiMT4xEdF2PZFzIRZu6C+NCGaay4sblV+Yb1GlWovaLwaIxISRkyipAwqqefLEOLWqlCqQZ+skkwb1ilWpXWTGPHJbvWp11AQEipRMvq5BLr48VSoILqhV8F0fiy+fv/8FxECIf4oD+/wKAAAA) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url(data:font/woff2;base64,d09GMgABAAAAAAM4ABAAAAAABoAAAALdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoIwghULDAABNgIkAwwEIAWEJgcgDAcbQwXInoNN2TwVcxEzVXGYYi559sfLj+D7td7vc2fe1mYhQOjDCpEskA2rxBJthMOPIIldKvPXfu191NupCqJ7Ygv/9rBEslQYIo1QCEk89OvKy9B8+V9Y9vM302+VcD3MJWvjGlyWBdK2gCJflEjA2dSIE8xt3fne4mn6HeLRpSx2mEmSXZpEoAZIQsiFQEVXTNS4CckizMmhAArZn9jE0Y1th2QAK2Dpy9Oi1NBEOjMDYGoajhX04QWJZgABf9CUMQBuWQJn7z98kL0PZU+gbv7wBal/+kNP00IoS2hrAn1NHNzYIhQ27zvsUS2EtqZkQoqWAIEEUUoN0iKQ/gAJGdqaFGhrynCgoixJljjUgwvgGyruFBUWCACEKGgBmkAFJawGjgGQA0ISUqVbdbV188XYWIu6dXXzz3zF6S+q1Tj9pnLmVceF7y+qZz+TKlEZcupjwdnviMqZhlOv62c+/zyyStTzUy+rVaurEaeN7mcUNqJ39fTHYQfvOPXRzIPCMZs8XYjGOgLj+fmra8lct3L8oJE6VbJC+npu+uHtfUROyqOrgy27qxbh7Zr8JkXgTvwvlCThZmhWocqaXp53q6RsPvvxDBTl8Aaj9cB/77ceDC8cQQvhe0BI7enFfO5NSK8bme6N5wAQSEPz2WUXA/uro/+fm8x+gm/ebl+Bb/7e/bOz4KTt7BehJIHgD9S0SME/rNegYOpIi9RlWDGEUWhyWdlDJQEAMglVZ2Qib4aGHxlCV6+QlDUgM9Qt5Po7gCadhamSvvi0oKY9lJQ1oIWayjVqaQFzYH2HBmKIQz1txyqQtqYWIg4h/GiH2gaGUrABTMUP6zlRhtCG2rABLj01PR3dpsLNGFe2Ns4hzs9xUaTi5+MB2KkrtJeQS0/bPa6iQKjMg2OyaFgHcozg8hkhWjCazkqqhSBODdlpaDS1ES0jR9SOYX2aVlXj0ZeZBGZF9ECIPo3iu/l5AAA=) format('woff2'); }
+    .lsq { transform-box: fill-box; transform-origin: center; animation: lPop 11s ease-out infinite; }
+    .l-in { animation: lIn 11s ease-out infinite; }
+    @keyframes lPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      8%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes lIn {
+      0%, 3% { opacity: 0; transform: translateX(-6px); }
+      10%, 88% { opacity: 1; transform: translateX(0); }
+      94%, 100% { opacity: 0; transform: translateX(-4px); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="298.5" height="82.5" rx="14" ry="14" fill="#F0F5FC" stroke="#CCD9EA" stroke-width="1.5"/>
+  
+    <rect x="16" y="16" width="52" height="52" rx="10" fill="#DDE6F1" stroke="#CCD9EA" stroke-width="1"/>
+    <g transform="translate(29, 29)">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="#0B3C9A"><path d="M12.49 10.2722v-.4496h1.3467v6.3218h-.7704a.576.576 0 01-.5763-.5729l-.0006.0005a3.273 3.273 0 01-1.9372.6321c-1.8138 0-3.2844-1.4697-3.2844-3.2823 0-1.8125 1.4706-3.2822 3.2844-3.2822a3.273 3.273 0 011.9372.6321l.0006.0005zM6.9188 7.7896v.205c0 .3823-.051.6944-.2995 1.0605l-.03.0343c-.0542.0615-.1815.206-.2421.2843L2.024 14.8h4.8948v.7682a.5764.5764 0 01-.5767.5761H0v-.3622c0-.4436.1102-.6414.2495-.8476L4.8582 9.23H.1922V7.7896h6.7266zm8.5513 8.3548a.4805.4805 0 01-.4803-.4798v-7.875h1.4416v8.3548H15.47zM20.6934 9.6C22.52 9.6 24 11.0807 24 12.9044c0 1.8252-1.4801 3.306-3.3066 3.306-1.8264 0-3.3066-1.4808-3.3066-3.306 0-1.8237 1.4802-3.3044 3.3066-3.3044zm-10.1412 5.253c1.0675 0 1.9324-.8645 1.9324-1.9312 0-1.065-.865-1.9295-1.9324-1.9295s-1.9324.8644-1.9324 1.9295c0 1.0667.865 1.9312 1.9324 1.9312zm10.1412-.0033c1.0737 0 1.945-.8707 1.945-1.9453 0-1.073-.8713-1.9436-1.945-1.9436-1.0753 0-1.945.8706-1.945 1.9436 0 1.0746.8697 1.9453 1.945 1.9453z"/></svg>
+    </g>
+    <text class="l-in" x="82" y="39" font-size="15" font-weight="700" fill="#0B131E" style="animation-delay:0.42s">Zalo</text>
+    <text class="l-in" x="82" y="59" font-size="12" fill="#5A687A" style="animation-delay:0.5s">0376911866</text>
+    <rect class="lsq" x="274" y="16" width="10" height="10" rx="2.5" fill="#BFCFF7" style="animation-delay:0.4s"/><rect class="lsq" x="274" y="34" width="10" height="10" rx="2.5" fill="#80A8F0" style="animation-delay:0.52s"/><rect class="lsq" x="274" y="52" width="10" height="10" rx="2.5" fill="#1463E1" style="animation-delay:0.64s"/>
+  
+</svg>

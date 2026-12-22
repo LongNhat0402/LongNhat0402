@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img" aria-label="Email — lylongnhat422009">
+  <title>Email — lylongnhat422009</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,d09GMgABAAAAAAUcABAAAAAACcQAAATDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVF4AfBEICod0hk4LHAABNgIkAxwEIAWEPgcgDAcb7AdRVHGSyL484Ml4jZchIsAqFLC2VQeGRJvayz4l0xdl9ePBH7cizjkN/r8fa+e+/9YQ9+maoYlPl9J2K3gphGQaksYlQSKb//959d1X9ZnXMEsMykwxxaTB9Be2xoDeeUkvuZ0zPLzd3r+LOI6at1ag0YVJ2BZ4IgmkUSQRXv77N/Y/QDZsnVtmlFIIGaIyQnOK4M3/wrKRw2nnW2D/AEZlGp13tIDOo/eBIoj/w0DKHlDLsvOAow7bbQ7yJbw6EQSyAIAxYsTFiUCGKj3QOHkisI8D/gUgkKHFGEnPuU07J65BHWBMI08zsSkCu1I/YFT0ViGLYWBIcARl4MgAwAWdw/nn7wtg/D111UH3D1hraaizm0icgSJS0ERybryIgKWDW0G5SIs2ewRikQcAAgFYuDZhL7AyhQrQp2gxhIV1itG7LH67RAOpqD4yCloc3op1osNVtAGrkLVn4T64xF233HTVxcThEVXlQmW7bQWgAGgGegCAfxxACqoPeaNZenF/XXt9W1Ndc52/w5rKmraa6Jmv0GlgrFQSZ6qH+PprfLZBQiij9NQXsbNfI5SxvOHUiSK8EghNE+OnviDGi7lsEGYMo0y3Eiw3p57sXgCnGu/OBPDE6WX0odEsqYWIeSNphrI96RiDR6QycAI42cJS7v4SQBH+ImarPQO3ZEpZDwhJkjHReBYnb9/XevOB7hTmEUwKlUCkAIk7fuZ9qg6mdsE0MZr+/GsH8fVwMVspEqmFWpSlBVwCjDItc77tyQsDvlL1uxcSKUPBxGz//6d4MeHxFuPRp9XyDzWL1ATN7rNth+O5VS5yJCHU/21IW1U2MmiW+Z6cXZye+wMetNALU+UJGyo21Rn8VibKrWXFLLcaZfxWQ12jkNS52GhwZERjtpoEU0Cp0ZoYUiB/EKS/Y18Vmkcor80a5sqJLZbXm0iVhrSSWTi4YB8dt87/9Vao2TwUG3ghBOkxdqDmbwZkGk7vpXOLiix1hVZkEi1doMhQVylFNoby6ymKvEIGXr2OJmK8BeDtPreVuRu6e5e9+0PoB8ZsuBGClyzw5WfS0slw/n2z+f3AwTBX9y1M72cKCmUe4qaVOeJmLFyBIkeTlDIfQ3sMDo+RNFKjgcTp/+5GPd3Qbex/D4J0+qc/z8mzM0baqiMddjOLKE2+JGfovEyeoUzUYZf3lbe8IbgjrvMDzxYmPpj4V9lHYSy3bJrqndQn1PMVq13LV3VWG6/T8nZ1n/DL62M1GdIbsdm4gYw3ZwQAELDeX+/ntGt9/+u+EB6Bu9vtO2h6+vrpP61pm8kPEGUAPT+Q2ZYexP01II5G9XgWJSGtz+eOUlMLcFzLAoFsW+J2RGG6sPy0TMsCNQngxEdOlCo/EE2OS2LQ7wrRdakQIyp4CFEdhpgEWUqKfAmLctugGaecBwHGrFvFWeMk4qwQFMWVCap4IpcyEW0LR7Bmm9e6NetmhZRV7VjB2RJTtmWb0HepATJzZBYtwk0Dks9AMqC+9Fxo+s1TS9lvmMhYt+GwrStKj6pb8D0DIjVAOZcjtwvYsm5JWRHajrJDxFu3NUo3seQ40YZtOvPmVQm9wTsK5hSfvdL8BtXOX9c3ScoR7T8ygAQehOcB) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB3AAAANuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwATBEICoNIgn8LFAABNgIkAyQEIAWEJgcgDAcb/QXILgacMou+EjbmKEnZuhGfP40P50TOm4uH79d6O/d1f+qZADCpWAKHOpGpKEbJZFetUPTza+79O8TkNtR0ZhYqYiEuYSWYZm00eHg58/2Wmoo3fsYrVIHRMpDqDtFNFy/oTpzg4v2p2Rba/2X5hf2PUzWPEoJ8DHgwhrn4GtVlpbGmFajkpambWiro1oL1ClrBOnd3zpaQ1MpB7XCIJWmPCxEoA5IkZEKFSiFQaKmlmDg8uQgRcvgfQKAw0HjY5P3EjiIXQhxi4fwEoeB/EIpZsVNE40MEApEDqk+plISQydNS7Fwo6VSaAcxoy2M11MdYgEQNloa/N30CcNEQQfm/3ZD9E5UExIU/96TO2He0VSGEagkNJXSU9rPYcgRsO1D4KF5oKJcJKeoCBBJEZXoA0lKA9DdIyNBQJtBQbigK1ZJkEgoOQQLC8LNyzVMmCMuE+J94mEN9VOFg53mgKRouIlmocmJ+uVV0UadrTKmiljKoWnS8Q5Yv0dE++3WU92VG1Bc5i+8TFEUUPcwfl0/3CBWnHoD5EY1KWRG1UkmtU5/vAmryAw+ja6UKDHW1fNiJtHXTLlsU2cHLUcdLT7vDe4mWx9Gnh2BeV5+CdTxqys/43CGA32qJsjY5x1uheWpKO6vKFqa1EVOajR2GnL6s0OymDO9aGyGtahrf1GPAVfxcWDIJk/vrgZsk/8ZlKZjH2Ypes023r0iquuaR8872QWPDHE+N3i1llbUjXXPJT/2aFQ0dE33Hwr1sY3rjQMu95Xs5hvQmAteoYukcbEcKdo4vwzpDjkrV9WVlQ5gJUm+8fjkmkAaHTEDWaTvxnX8RePYX/Phewdzf+//ObJNW4J9+thiCjwukpRNuS5wACMdq0lJYT1hFq3gS2Z/UiO8CNU6LcEOY/rBMQskpuMhr8MCHUGjpBSXVHlBmsGOU62wtVWhuMl+po/aCoKwxVar2gOooK36julBgPhEBCqExchR8HDQrGDhY2OTGMcj1k6LgEJKZIiIkUmU8ET66ZQxSMhwiQoT+euuvn35Knwgsoa9O3QjT9eu4qNLw5zsHiIhpSK0kCP31rcG2Fg5gjPBgcC5pSHAx0LSN4yjIsYnshghdT34hcmIy7froYwsOOTYFqmobiAjU0Lg1FqNlMqzs/9Qj5N+J3D3kAgA=) format('woff2'); }
+    .lsq { transform-box: fill-box; transform-origin: center; animation: lPop 11s ease-out infinite; }
+    .l-in { animation: lIn 11s ease-out infinite; }
+    @keyframes lPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      8%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes lIn {
+      0%, 3% { opacity: 0; transform: translateX(-6px); }
+      10%, 88% { opacity: 1; transform: translateX(0); }
+      94%, 100% { opacity: 0; transform: translateX(-4px); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="298.5" height="82.5" rx="14" ry="14" fill="#F0F5FC" stroke="#CCD9EA" stroke-width="1.5"/>
+  
+    <rect x="16" y="16" width="52" height="52" rx="10" fill="#DDE6F1" stroke="#CCD9EA" stroke-width="1"/>
+    <g transform="translate(29, 29)">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#0B3C9A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+    </g>
+    <text class="l-in" x="82" y="39" font-size="15" font-weight="700" fill="#0B131E" style="animation-delay:0.26s">Email</text>
+    <text class="l-in" x="82" y="59" font-size="12" fill="#5A687A" style="animation-delay:0.34s">lylongnhat422009</text>
+    <rect class="lsq" x="274" y="16" width="10" height="10" rx="2.5" fill="#BFCFF7" style="animation-delay:0.2s"/><rect class="lsq" x="274" y="34" width="10" height="10" rx="2.5" fill="#80A8F0" style="animation-delay:0.32s"/><rect class="lsq" x="274" y="52" width="10" height="10" rx="2.5" fill="#1463E1" style="animation-delay:0.44s"/>
+  
+</svg>

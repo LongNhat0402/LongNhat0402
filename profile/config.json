@@ -1,0 +1,182 @@
+{
+  "username": "LongNhat0402",
+  "name": "Lynx",
+  "role": "Full-stack developer and IoT enthusiast building smart connected systems.",
+  "location": "Dong Nai City",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": {
+    "left": 44,
+    "top": 8,
+    "width": 576,
+    "height": 576
+  },
+  "colors": {
+    "light": {
+      "card": "#F0F5FC",
+      "border": "#CCD9EA",
+      "text": "#0B131E",
+      "secondary": "#5A687A",
+      "squares": [
+        "#DDE6F1",
+        "#BFCFF7",
+        "#80A8F0",
+        "#1463E1",
+        "#0B3C9A"
+      ],
+      "portrait": [
+        "#CEDDF9",
+        "#BFCFF7",
+        "#9BBBF3",
+        "#6897EC",
+        "#2E72E5",
+        "#1463E1",
+        "#0B3C9A"
+      ]
+    },
+    "dark": {
+      "card": "#0A0F14",
+      "border": "#1A242E",
+      "text": "#F0F5FC",
+      "secondary": "#8B9AA9",
+      "squares": [
+        "#0F1824",
+        "#0D2C5A",
+        "#12489A",
+        "#1463E1",
+        "#5A9BFF"
+      ],
+      "portrait": [
+        "#0D2246",
+        "#0D2C5A",
+        "#103B7C",
+        "#12489A",
+        "#1463E1",
+        "#387FF0",
+        "#5A9BFF"
+      ]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building Hộp Thuốc Thông Minh",
+      "date": "today"
+    },
+    {
+      "message": "build: working on Lyra, a music web app",
+      "date": "last week"
+    },
+    {
+      "message": "ship: released \"Người gieo nắng\" as a gift for teachers",
+      "date": "last month"
+    },
+    {
+      "message": "init: started learning to code and exploring IoT — ESP32, Arduino, Raspberry Pi",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "ESP32",
+      "icon": "espressif"
+    },
+    {
+      "name": "Arduino",
+      "icon": "arduino"
+    },
+    {
+      "name": "Raspberry Pi",
+      "icon": "raspberrypi"
+    }
+  ],
+  "projectsUrl": "https://longnhat0402.github.io",
+  "projects": [
+    {
+      "name": "hop-thuoc-thong-minh",
+      "description": "Smart connected pillbox on ESP32-S3 with TFT display, IR drop sensor, and 4G reminders.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": [
+        "ESP32-S3",
+        "IoT",
+        "PlatformIO"
+      ],
+      "url": "https://longnhat0402.github.io"
+    },
+    {
+      "name": "lyra",
+      "description": "Modern music web application built for fast, distraction-free listening.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": [
+        "Web App",
+        "Node.js",
+        "Audio"
+      ],
+      "url": "https://longnhat0402.github.io"
+    },
+    {
+      "name": "nguoi-gieo-nang",
+      "description": "Interactive web gift released for teachers to celebrate gratitude and memories.",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "tags": [
+        "Web",
+        "CSS",
+        "Gift"
+      ],
+      "url": "https://longnhat0402.github.io"
+    },
+    {
+      "name": "longnhat0402.github.io",
+      "description": "Browse all my full-stack web apps, embedded hardware builds, and experiments.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": [
+        "Portfolio",
+        "Full-Stack",
+        "IoT"
+      ],
+      "url": "https://longnhat0402.github.io"
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@_lonq.nah_",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/_lonq.nah_"
+    },
+    {
+      "name": "Facebook",
+      "handle": "lonq.nht",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/lonq.nht"
+    },
+    {
+      "name": "Email",
+      "handle": "lylongnhat422009",
+      "icon": "email",
+      "url": "mailto:lylongnhat422009@gmail.com"
+    },
+    {
+      "name": "Telegram",
+      "handle": "@lonq_nht",
+      "icon": "telegram",
+      "url": "https://t.me/lonq_nht"
+    },
+    {
+      "name": "Zalo",
+      "handle": "0376911866",
+      "icon": "zalo",
+      "url": "https://zalo.me/0376911866"
+    }
+  ]
+}

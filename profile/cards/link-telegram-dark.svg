@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img" aria-label="Telegram — @lonq_nht">
+  <title>Telegram — @lonq_nht</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,d09GMgABAAAAAAWgABAAAAAAC/wAAAVDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhyDOAZgP1NUQVReAGQRCAqJLId2CyAAATYCJAMgBCAFhD4HIAwHGxAKUVRxDiP7OoGt63W2IChVS8YYWABQ5Amvz5MgZUOCpPnJy07x8P3c57kv+bBJAQDs+oIiUKxrUSKMr2QY36ki/2va3s/mKKX0kNo2FAf2cFiNUAzGwvPA5d6/aw30RNsiiRxqARbdEI/G6gXFxn/qtvWXVF7Cb9CkKILoFh3Sq2bPteRM4iVygqvrYD3UEux/gGXYOXYAPv/HTFch2Kl7o2HSAIejLvqL1riopmvyiKTWpNMMwQ1uEzGbGXh8KD+HQBNASCpCCMKTF7qoQ3M29s6QJYf//wOD0McMoXZBo8Q9FLBhudfdksORhQqSXE2DMjoRfAXPwREnhgNLOlQhhLqIVSBVwJmBkG74mDOZQkRpBASs38he0vVJSc3J+oUp7JybZUSTAhnCxzZK1RDpknjmrbDBfYUjeUYmXOvLdP/zFwLJjjpOjuXojDcpJE00yyc1paO4wBR0BXwRPKCtkBPc4diEGvcj6KEJAm+71tvCdtfy+Ut52kCn0SedmnOAxcHqsQ0jWQISDSr5sO6iFeAxmIGXf35XcE+YviZ08XdA6if8ooeUeBY3bTD0abRHNzjhP6QwNb+kt+J7SSlaAKaAL0UepyH1SWCz2AbEUwjezLA7xsaiFaCFItJvZ3hkcPhC/A9BeP/rFg3p16dXd1GBECr5JfTQbr9rDXEBUh2QC1YTkpTbgGtNtF9WlCwqC0rFBjErH1kwXLBaUFZKygGfmn49qcgOcpK+UtNTbDmsiKb5gcyFQHsPfmA7HUQw+cs1wIG6VlYKyddxoDlmfc5gxwCYBYyeDgZNqczD8/QuRuxBlIp0wLA2Te1Y56zJWe+ZW3zuGrwCFNqfLLmXmtfKanONaY1LoFjtVEQx+GMe2WjpNL2gg9wPkspNc22uGnmmS44BBy5PsuiqXIxoUHkXc2UYU+N27FCQdSiYqX49etAO7q5qv1P/wEBtpS/hFruba+QMBSQhS81Ul7E5UbFIaDhCIEmg2p9ycSP83h6UGsU5Ku03pCDBleV0vvOg2LxeockBwUmwGw1OnFzohioR9sDgpDpQFAUh0o10kahI1DHYVwSmdiY5DcbGsRIGl6UUJk8lpxZIcQkdZ2yYy966+D08jojtj7WowyNiMaQfuRKQQwl5BDYiHRlhR+5I72Bx0f1SEIX3gAcChHlNOh8ng0YKmOp0PA0WbTqA63g8+MWLnCqctB/FJIg5g9epz+p38oAVXjgP4DuKRhJvU8tZpLWGkPMLIyML+etUmLWT67g/xIX8Gj4uhP7jblfMswndCBcB7RbKppfnyDPyyhJJno6HR2pwsV++h3uDX41fAzCkC6WjqWukJqqhjTyYjhY/3mPOaCpDDz9jIO0dyvipfNXhDOMd5PJSeW3J2LTLilSQURQZCb7dhefFeCkDlRiT5AWf1D/pgNPjAgTSOPHnPqH9csq/Act+wptL88Pj8W9d+PQz4u8lXLHPqEog+CEaSAYG5mc3DUjlDLSU3bjT4M65K5Pmvqc/jt8nhn6vfl8i0NwZI9cNVE+WSSidUoq8Afc9VlLo4o+UNPOMlJnim5QbQiNVdLJHrBqkhSVool2f3EQwmpOQxUNugRys4nNJPNs4icMku6Qy6QzcDhW3IiIxeWL7fB5fvxMqXcIhiVxQRWIm66OajBgwYtiwur8plNHUVgHM2glGavbw9kDXD3SutsXAu+iJpqu6hxzQ5AyBqt248lJHIj6LSlZdalmCM/giIXeXScAFQOMZgwbpTGblxLMB8rcPNnjAUAefm+3GVPr9zzQCQsXbuXNiAAAA) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url(data:font/woff2;base64,d09GMgABAAAAAAQkABAAAAAAB9gAAAPKAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoRkhAgLEgABNgIkAxIEIAWEJgcgDAcbUgZRVFHyyL4osBuODVFhZao2HKEG1PT14Wt6r/2uFWntEUOIBIJLPATH3nf3/yITcEBRtqb5gAY+ywSPBB7oBjSO+sm/8s3fvWBmz/T/S84BqpNKrMzuqC6V3IVoePfFFkQ6GQ7c1/9ljYX7HwC29f9cTm9s4ft4U+gMe9FY08akoqxtmeZRPCceVyBpgGmCAUBj7U4M5Kv1IALVgJRCiVCmTAhU6uYGjW9ZHZxShH9BoNKoAMzIqzaXo1qwgDmTirlaz0rIzbwAzLHpsSYmWSCp4GnDX5wdAJcWGfvnb4fCT4T1Qxev++RoHqGfmRDKJZoxGMZsHDlFWH+cGtUJzfgKQkY9QCAhSvOZXAX5DhIFNOMJNOObBmqVS6UWcSRkNIxf6pj6HebKuTNH9gpQFeJfdbhyx9YDlXjBB6AICEmx0LO8ZxZxwZ4WlkEOxAwjc8D8+vk9NLZPCBpbw/MrTnh/nyzsAoMRDh3daVjYRwjPP4fRVW6OiZqodejgXQABjG6ShWVXsrPTisa28PwGQGM9IguvEGpcZmpZp5pJA4SQBsJvlVoWtpExrfSYb7YADyNz/ugLQoCYESBBY9uTczHEKTPIYN7YLTx/wzrHl7VpHPBW98V8k76i/+krKXw/Xc81l1WrGkVzkUFp4cG1Ff2nyvtaOyVU3NDVx9qlpDcXerfH58SH5s4EHA8HlkHY6QJZfBKbPZ+dxMriC/KllduLagNT+hND0lQD5gX9dbZ5HsltCQlDyfYfAs7ck18OORsQjKSut3IrSnLrhAZOxUaeOqjrLVdGPhRQq2FZ28yoolg2tigqKjGOjUuE0YSq0PCq+Ee3DeFBHj4e1wwQFyAtsUcRicFhUYXpVT5vxIyhsaml2Ze151yHHR2W3M61nHMbcnTUkBboCOhWeFY2+09W0SzRcEETnvGKqOji+CYAAAAEAEwCn/ZJ5jot0/6VF3gfAQCOt64dAwAcH238/kzjma28z1yiVILgJ4RydYT5s+7zxT4uV7WIkKRAEVdxOiCU21LuWuns9QoSVTYVRLECz95KCN3eQyr3DAVjpqFoFAslOhXwpYb5CIJqrVCq3DPUqVb5G9XDmKejwdEqRnHUFEQaSSjIyFElJKgcRhwFLZNyOlo64XLoqIk1kDAyUdDR8hIjQoxo0SuDXpzy6pw7/lQlcqSeaMeD79+eS0evj/EtdS8xosK0l7oWIhnmhsdUMdJRkhChvGTrQsnpGLEnaM8vhNIzSREpkowCJddFKIKIjkbkCaNGvjEfjMcz7j8xQGi+j714AA==) format('woff2'); }
+    .lsq { transform-box: fill-box; transform-origin: center; animation: lPop 11s ease-out infinite; }
+    .l-in { animation: lIn 11s ease-out infinite; }
+    @keyframes lPop {
+      0%, 2% { opacity: 0; transform: scale(0.35); }
+      8%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes lIn {
+      0%, 3% { opacity: 0; transform: translateX(-6px); }
+      10%, 88% { opacity: 1; transform: translateX(0); }
+      94%, 100% { opacity: 0; transform: translateX(-4px); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="298.5" height="82.5" rx="14" ry="14" fill="#0A0F14" stroke="#1A242E" stroke-width="1.5"/>
+  
+    <rect x="16" y="16" width="52" height="52" rx="10" fill="#0F1824" stroke="#1A242E" stroke-width="1"/>
+    <g transform="translate(29, 29)">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="#5A9BFF"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </g>
+    <text class="l-in" x="82" y="39" font-size="15" font-weight="700" fill="#F0F5FC" style="animation-delay:0.34s">Telegram</text>
+    <text class="l-in" x="82" y="59" font-size="12" fill="#8B9AA9" style="animation-delay:0.42s">@lonq_nht</text>
+    <rect class="lsq" x="274" y="16" width="10" height="10" rx="2.5" fill="#0D2C5A" style="animation-delay:0.3s"/><rect class="lsq" x="274" y="34" width="10" height="10" rx="2.5" fill="#12489A" style="animation-delay:0.42s"/><rect class="lsq" x="274" y="52" width="10" height="10" rx="2.5" fill="#1463E1" style="animation-delay:0.54s"/>
+  
+</svg>
